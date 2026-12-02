@@ -39,7 +39,10 @@
 clear all
 set more off
 set type double
-cd "C:\Users\chris\RCEP_local"
+* Folder kerja: letakkan keempat file data (lihat README) di folder ini.
+* Ubah path di bawah sesuai komputer Anda.
+global WORK   "C:\Users\chris\RCEP_local"
+cd "$WORK"
 capture log close
 log using "analysis_fdi_final.log", replace text
 
@@ -58,7 +61,7 @@ di as txt "# PART 0 -- Import mentah IMF DIP (semua indikator)"
 di as txt "############################################################"
 
 di as txt "=== Import raw CSV dari IMF DIP (data.imf.org) ==="
-import delimited "C:\Users\chris\Downloads\dataset_2026-09-15T12_33_51.315651810Z_DEFAULT_INTEGRATION_IMF.STA_DIP_12.0.1.csv", ///
+import delimited "dataset_2026-09-15T12_33_51.315651810Z_DEFAULT_INTEGRATION_IMF.STA_DIP_12.0.1.csv", ///
     clear varnames(1) case(preserve) stringcols(_all) encoding("utf-8")
 di as txt "N (raw, wide) = " _N
 
@@ -194,7 +197,7 @@ di as txt "# PART 3 -- RTA (kontrol) + Gravity controls"
 di as txt "############################################################"
 
 di as txt "=== 3a. RTA DATA -> filter reporter=RCEP15 (counterpart semua negara) ==="
-use "G:\.shortcut-targets-by-id\1MoATVFpbL3WxChSrh3KZgsSotrCg3D8j\Handover RCEP\Ex Ante\Datasets\RTA DATA.dta", clear
+use "RTA DATA.dta", clear
 gen byte imp_is_rcep = 0
 foreach c of local rcep15 {
     replace imp_is_rcep = 1 if importer == "`c'"

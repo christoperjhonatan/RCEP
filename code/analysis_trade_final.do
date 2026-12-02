@@ -23,7 +23,10 @@ clear all
 set more off
 set type double
 
-cd "C:\Users\chris\RCEP_local"
+* Folder kerja: letakkan keempat file data (lihat README) di folder ini.
+* Ubah path di bawah sesuai komputer Anda.
+global WORK   "C:\Users\chris\RCEP_local"
+cd "$WORK"
 capture log close
 log using "analysis_trade_final.log", replace text
 
