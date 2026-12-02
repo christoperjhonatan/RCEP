@@ -7,11 +7,11 @@ Dua do-file Stata:
 ## Data
 Data tidak disertakan di repo. Letakkan file berikut di folder kerja, lalu sesuaikan `global WORK` di bagian atas do-file.
 
-| File | Dipakai oleh |
-|---|---|
-| `rcep15_MASTER_LONG.dta` | trade, FDI (dosis tarif) |
-| `dataset_2026-09-15T12_33_51.315651810Z_DEFAULT_INTEGRATION_IMF.STA_DIP_12.0.1.csv` (IMF DIP) | FDI |
-| `RTA DATA.dta` | FDI (kontrol RTA) |
-| `Gravity_V202211_local.dta` | FDI (kontrol gravity) |
+| File | Dipakai oleh | Unduh |
+|---|---|---|
+| `rcep15_MASTER_LONG.dta` (3,8 GB) | trade, FDI (dosis tarif) | [Google Drive](https://drive.google.com/file/d/1hXv6NYhJtCwdbY-7btki20QBfGyFYQzG/view?usp=drive_link) |
+| `dataset_2026-09-15T12_33_51.315651810Z_DEFAULT_INTEGRATION_IMF.STA_DIP_12.0.1.csv` (97 MB; IMF DIP) | FDI | [Google Drive](https://drive.google.com/file/d/1nU4_ADOqzpodEXTLsjXueLNGmc7pVgfM/view?usp=drive_link) |
+| `RTA DATA.dta` (95 MB) | FDI (kontrol RTA) | [Google Drive](https://drive.google.com/file/d/1SgaSzKEzA39iDUU6a9ILu_xCn_V8PMmh/view?usp=drive_link) |
+| `Gravity_V202211_local.dta` (1,4 GB) | FDI (kontrol gravity) | [Google Drive](https://drive.google.com/file/d/1-IjGAj0V67krIlkQ99M-I5OvnIqqx6ql/view?usp=drive_link) |
 
 Paket Stata: `ppmlhdfe`, `reghdfe`, `sdid`, `csdid`, `outreg2`.
