@@ -1,0 +1,22 @@
+FDI: Dose-response RCEP - baseline vs robustness FE tiga arah			
+	(1)	(2)	(3)
+			9c - ATT pooled
+VARIABLES	9a - Baseline FE pair+tahun	9b - Robustness FE tiga arah	sampel penuh
+			
+pair_post	0.460	1.113	0.0835
+	(0.295)	(0.987)	(0.0836)
+pair_post_dose	-0.0105	-0.0987	
+	(0.0390)	(0.0728)	
+Constant	6.081***	5.912***	2.538***
+	(0.0913)	(0.317)	(0.00178)
+			
+Observations	1,137	1,137	18,759
+R-squared	0.943	0.956	0.965
+R-squared	0.943	0.956	0.965
+FE pasangan	YES	YES	YES
+FE tahun	YES	NO	NO
+FE reporter x tahun	NO	YES	YES
+FE counterpart x tahun	NO	YES	YES
+N obs	1137	1137	18759
+Robust standard errors in parentheses			
+*** p<0.01, ** p<0.05, * p<0.1			

@@ -1,0 +1,7 @@
+*.log
+!run_2026-11-19/*.log
+*.tmp
+*.dta
+!data_small/*.dta
+*.csv
+__pycache__/

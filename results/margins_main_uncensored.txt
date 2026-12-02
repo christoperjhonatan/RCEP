@@ -1,0 +1,18 @@
+Dekomposisi Intensive vs Extensive Margin - Indonesia HS6 (takterensor		
+)		
+	(1)	(2)
+VARIABLES	Extensive - dose_unc	Intensive - dose_unc
+		
+dose_unc	-0.00403**	0.000679
+	(0.00190)	(0.00301)
+Constant	0.0664***	9.826***
+	(2.36e-05)	(0.000610)
+		
+Observations	10,653,120	648,842
+R-squared	0.678	0.804
+FE produk-mitra	YES	YES
+FE produk-tahun	YES	YES
+FE mitra-tahun	YES	YES
+N obs	1.070e+07	648842
+Robust standard errors in parentheses		
+*** p<0.01, ** p<0.05, * p<0.1		
